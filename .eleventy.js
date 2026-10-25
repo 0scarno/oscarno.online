@@ -15,7 +15,7 @@ export default function(eleventyConfig){
     })
 
     eleventyConfig.addCollection("postDateSort", function (collectionsApi) {
-        return collectionsApi.getFilteredByTags("journal").sort(function(a,b) {
+        return collectionsApi.getFilteredByTags("post").sort(function(a,b) {
             //return a.date - b.date; // sort by date - ascending
 			return b.date - a.date; // sort by date - descending
 			//return a.inputPath.localeCompare(b.inputPath); // sort by path - ascending
@@ -26,7 +26,7 @@ export default function(eleventyConfig){
     eleventyConfig.addCollection("project", function (collectionApi) {
         return collectionApi
         .getAllSorted()
-        .filter((item) => 
+        .filter((item) =>
             item.inputPath.startsWith ("./projects/") &&
             item.inputPath.split("/").pop() == "index.njk"
         );

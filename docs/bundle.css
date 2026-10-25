@@ -47,7 +47,7 @@ body {
     background-color: var(--background-color);
     word-wrap: break-word;
     overflow-wrap: break-word;
-    line-height: 1.5;
+    line-height: 1.2;
     color: var(--text-color);
   	display: flex;
     flex-direction: column;
@@ -160,6 +160,7 @@ img {
   max-width: 75%;
   max-height: 300px;
   margin: auto;
+  padding-bottom: 1em;
   border-radius: 5px;
 }
 

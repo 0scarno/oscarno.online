@@ -2,10 +2,10 @@
 title: now
 ---
 # {{title}}
-## Goals for Season 3, 2026:  
-- Make 12 pieces of music
-- Go completely offline for 7 straight days
-- Spruce up the [Memory Card Audio Website](memorycardaudio.com)
+## Goals for Season 4, 2026:  
+- Wrap one project
+- Game Jam
+- Take a break in the middle
 
 ## Things I'm working on rn:
 - [Moonbrella](https://store.steampowered.com/app/3433800/Moonbrella/)  
