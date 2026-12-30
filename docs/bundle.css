@@ -154,6 +154,7 @@ hr {
 }
 
 img {
+  border-radius: 4px;
   display: block;
   width: auto;
   height: auto;
@@ -161,7 +162,7 @@ img {
   max-height: 300px;
   margin: auto;
   padding-bottom: 1em;
-  border-radius: 5px;
+  padding-top: 1em;
 }
 
 code {

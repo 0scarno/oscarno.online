@@ -2,6 +2,13 @@ import { DateTime } from "luxon";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 //const { DateTime } = require("luxon");
 
+export const config = {
+    dir:{
+        input:"src",
+        output: "docs" // Output to docs folder rather than _site
+    }
+}
+
 export default function(eleventyConfig){
     eleventyConfig.addPassthroughCopy("bundle.css");
     eleventyConfig.addPlugin(eleventyImageTransformPlugin);
@@ -33,16 +40,8 @@ export default function(eleventyConfig){
     });
 
     eleventyConfig.addPreprocessor("drafts", "njk,md,liquid", (data, content) => {
-		if(data.draft) {
-			return false;
-		}
-	});
+      if(data.draft) {
+          return false;
+      }
+    });
 };
-
-
-export const config = {
-    dir:{
-        input:".",
-        output: "docs" // Output to docs folder rather than _site
-    }
-}
